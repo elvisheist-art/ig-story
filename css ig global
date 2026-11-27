@@ -54,18 +54,18 @@
 .ig-prof-handle { display: flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 700; letter-spacing: 0.3px; }
 .ig-pseu { font-family:nunito; text-transform:uppercase; font-weight:800; font-size:13px; display: inline-block; margin-top:10px; }
 .ig-prof-dots { font-size: 12px; letter-spacing: 1.5px; }
-.ig-prof-header { display: flex; align-items: center; gap: 28px; padding: 8px 26px 14px; }
-.ig-prof-avatar { width: 78px !important; height: 78px !important; border-radius: 50%; object-fit: cover; flex-shrink: 0;  background:linear-gradient(53deg,rgba(52, 10, 191, 1) 0%, rgba(255, 20, 185, 1) 30%, rgba(255, 51, 0, 1) 66%, rgba(255, 221, 0, 1) 100%); padding:2px; }
+.ig-prof-header { display: flex; align-items: center; padding: 8px 26px 14px; }
+.ig-prof-avatar { width: 78px !important; height: 78px !important; border-radius: 50%; object-fit: cover; flex-shrink: 0;  background:linear-gradient(53deg,rgba(52, 10, 191, 1) 0%, rgba(255, 20, 185, 1) 30%, rgba(255, 51, 0, 1) 66%, rgba(255, 221, 0, 1) 100%); padding:4px; }
 .ig-prof-stats { flex: 1; display: flex; justify-content: space-around; text-align: center; }
 .ig-prof-stats div { display: flex; flex-direction: column; gap: 2px; }
-.ig-prof-stats strong { font-size: 13.5px; font-weight: 700; color: #262626; }
-.ig-prof-stats span { font-size: 12.5px; color: #262626; }
+.ig-prof-stats strong { font-size: 13.5px; font-weight: 700; }
+.ig-prof-stats span { font-size: 10px; }
 .ig-prof-bio { padding: 0 26px 14px; font-size: 12.5px; line-height: 1.45; }
 .ig-prof-bio b { display: block; font-weight: 700; color: #262626; margin-bottom: 2px; }
 .ig-prof-bio p { margin: 0 0 4px; color: #737373; }
 .ig-prof-bio small { display: block; font-size: 11.5px; color: #262626; }
 .ig-prof-actions { display: flex; justify-content: center; gap: 8px; padding: 0 16px 10px; }
-.ig-prof-actions button { height: 22px; background: #fff; border: 1px solid #dbdbdb; border-radius: 4px; color: #262626; font-size: 12px; font-weight: 600; cursor: pointer; transition: background 0.15s, border-color 0.15s; }
+.ig-prof-actions button { height: 22px; background: #fff; border: 1px solid #dbdbdb; border-radius: 4px; color: #262626; font-size: 10px; font-weight: 600; cursor: pointer; transition: background 0.15s, border-color 0.15s; }
 .ig-prof-actions button:hover { background: #fafafa; }
 .ig-follow-btn { padding: 0 22px; }
 .ig-follow-btn.following { background: #efefef; border-color: #efefef; }
